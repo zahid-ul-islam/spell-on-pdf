@@ -133,7 +133,7 @@ export default function PdfDividerPage() {
   const renderActionBar = () => {
     if (!pdfState) return null;
     
-    let isDisabled = false;
+    let isDisabled: boolean;
     let summaryText: React.ReactNode;
     
     if (mode === 'extract') {
